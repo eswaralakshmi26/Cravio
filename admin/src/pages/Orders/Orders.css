@@ -1,0 +1,269 @@
+.orders{
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px;
+    background: #f5f5f5;
+}
+
+.orders h2{
+    color: #c62828;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Order Card */
+
+.order-card{
+    background: #fff;
+    border-radius: 15px;
+    padding: 22px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    border-left: 6px solid #d32f2f;
+    transition: .3s;
+}
+
+.order-card:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(211,47,47,.18);
+}
+
+/* Header */
+
+.order-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.order-icon{
+    width: 70px;
+    height: 70px;
+    background: #ffebee;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.order-icon img{
+    width: 45px;
+    height: 45px;
+}
+
+.customer-details{
+    flex: 1;
+}
+
+.customer-details h3{
+    color: #c62828;
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+
+.customer-details p{
+    margin: 5px 0;
+    color: #555;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+
+/* Food Items */
+
+.food-items{
+    background: #fcfcfc;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.food-items h4{
+    color: #c62828;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.food-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dashed #ddd;
+}
+
+.food-item:last-child{
+    border-bottom: none;
+}
+
+.food-item span:first-child{
+    font-size: 15px;
+    color: #444;
+}
+
+.qty{
+    background: #d32f2f;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Order Summary */
+
+.order-summary{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 12px;         
+    min-width: 200px;
+    margin-bottom: 12px; 
+}
+
+.summary-item{
+    text-align: right;
+}
+
+.summary-title{
+    display: block;
+    font-size: 14px;
+    color: #777;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.summary-item h2{
+    margin: 0;
+    color: #d32f2f;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.order-summary select{
+    width: 180px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.3s ease;
+}
+/* Food Processing */
+
+.processing-select{
+    background: #fff8e1;
+    color: #f9a825;
+    border: 2px solid #f9a825;
+}
+
+.processing-select:focus{
+    border-color: #f9a825;
+    box-shadow: 0 0 8px rgba(249,168,37,.4);
+}
+
+/* Out for Delivery */
+
+.delivery-select{
+    background: #e3f2fd;
+    color: #1565c0;
+    border: 2px solid #1565c0;
+}
+
+.delivery-select:focus{
+    border-color: #1565c0;
+    box-shadow: 0 0 8px rgba(21,101,192,.4);
+}
+
+/* Delivered */
+
+.delivered-select{
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 2px solid #2e7d32;
+}
+
+.delivered-select:focus{
+    border-color: #2e7d32;
+    box-shadow: 0 0 8px rgba(46,125,50,.4);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+
+    .order-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .status-box {
+        width: 100%;
+    }
+
+    .status-box select {
+        width: 100%;
+    }
+
+    .order-info {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* Amount + Status horizontally */
+    .order-summary {
+        width: 100%;
+        min-width: 0;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+        margin-bottom: 10px;
+    }
+
+    .summary-item {
+        text-align: left;
+        flex: 1;
+    }
+
+    .summary-item h2 {
+        font-size: 24px;
+    }
+
+    .order-summary select {
+        width: 160px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .order-summary {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .summary-item {
+        flex: 1;
+    }
+
+    .summary-title {
+        font-size: 12px;
+    }
+
+    .summary-item h2 {
+        font-size: 22px;
+    }
+
+    .order-summary select {
+        width: 140px;
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+}

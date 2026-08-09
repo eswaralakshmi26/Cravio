@@ -1,0 +1,97 @@
+.search-results {
+
+    width: 100%;
+
+    padding: 50px 5vw;
+
+    min-height: 60vh;
+}
+
+
+.search-results h2 {
+
+    font-size: 28px;
+
+    color: #2B1D1D;
+
+    margin-bottom: 35px;
+}
+
+
+/* FOOD GRID */
+
+.search-food-list {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 30px;
+}
+
+
+/* NO RESULTS */
+
+.no-results {
+
+    text-align: center;
+
+    padding: 70px 20px;
+}
+
+
+.no-results h3 {
+
+    font-size: 24px;
+
+    color: #2B1D1D;
+
+    margin-bottom: 10px;
+}
+
+
+.no-results p {
+
+    color: #777;
+
+    font-size: 16px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+
+    .search-food-list {
+
+        grid-template-columns:
+            repeat(3, 1fr);
+
+        gap: 25px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .search-results {
+
+        padding: 35px 5vw;
+    }
+
+    .search-food-list {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 18px;
+    }
+
+    .search-results h2 {
+
+        font-size: 22px;
+    }
+}

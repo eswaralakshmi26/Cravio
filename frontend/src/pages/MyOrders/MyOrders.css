@@ -1,0 +1,205 @@
+.my-orders{
+    width:80%;
+    margin:50px auto;
+    animation:fadeIn .5s ease;
+}
+
+.my-orders h2{
+    margin-bottom:30px;
+    color:#c1121f;
+    font-size:32px;
+    font-weight:600;
+}
+
+.orders-container{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.order-card{
+    background:#fff;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,.12);
+    border:1px solid rgba(193,18,31,.08);
+    transition:all .3s ease;
+}
+
+.order-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 18px 35px rgba(193,18,31,.20);
+}
+
+.order-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.order-header h3{
+    color:#333;
+}
+
+.status{
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Food Processing */
+.processing{
+    background: #fff8e1;
+    color: #f9a825;
+    border: 1px solid #f9a825;
+}
+
+/* Out for Delivery */
+.delivery{
+    background: #e3f2fd;
+    color: #1565c0;
+    border: 1px solid #1565c0;
+}
+
+/* Delivered */
+.delivered{
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #2e7d32;
+}
+
+.order-items{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin:20px 0;
+}
+
+.order-item{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.order-item img{
+    width:70px;
+    height:70px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.order-item div{
+    flex:1;
+}
+
+.order-item h4{
+    margin-bottom:6px;
+    color:#333;
+}
+
+.order-item p{
+    color:#666;
+    font-size:15px;
+}
+
+.order-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:15px;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.order-footer p{
+    color:#444;
+    font-size:16px;
+}
+
+.empty-orders{
+    text-align:center;
+    padding:80px 20px;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 8px 25px rgba(0,0,0,.12);
+}
+
+.empty-orders h3{
+    color:#c1121f;
+    margin-bottom:10px;
+}
+
+.empty-orders p{
+    color:#666;
+}
+
+.order-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.order-actions{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.cancel-btn{
+    padding:8px 16px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(135deg,#ff4d4d,#c1121f);
+    color:white;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .3s ease;
+}
+
+.cancel-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 18px rgba(193,18,31,.35);
+}
+
+.cancel-btn:active{
+    transform:scale(.97);
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media (max-width:768px){
+
+    .my-orders{
+        width:95%;
+    }
+
+    .order-item{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .order-footer{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .order-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+}
