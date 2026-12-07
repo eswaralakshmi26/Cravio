@@ -50,7 +50,7 @@ The frontend and admin panel communicate with the backend through REST APIs. The
 
 ###  Architecture Diagram
 
-![Cravio System Architecture](images/cravio-architecture.png)
+![Cravio System Architecture](cravio-architecture.png)
 
 ### 🧩 Architecture Components
 
