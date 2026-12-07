@@ -52,7 +52,7 @@ The frontend and admin panel communicate with the backend through REST APIs. The
 
 ![Cravio System Architecture](cravio-architecture.png)
 
-### 🧩 Architecture Components
+###  Architecture Components
 
 **1. Customer Frontend**
 
